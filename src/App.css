@@ -1,0 +1,238 @@
+/* ----------------- Import Google Font ----------------- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+/* ----------------- General ----------------- */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+}
+
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+p {
+  color: #555;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ----------------- Hero Section ----------------- */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 12px rgba(0,0,0,0.7);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #fffa;
+}
+
+.hero p {
+  font-size: 1.4rem;
+  margin: 15px 0 30px 0;
+  color: #f0f0f0;
+}
+
+/* ----------------- Buttons ----------------- */
+button {
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  transition: 0.3s;
+  border-radius: 12px;
+  padding: 14px 32px;
+  font-size: 16px;
+  margin: 10px;
+}
+
+.hero .btn-primary {
+  background: linear-gradient(90deg,#007bff,#8e2de2);
+  color: white;
+  font-size: 18px;
+}
+
+.hero .btn-whatsapp {
+  background: #25D366;
+  color: white;
+  font-size: 18px;
+}
+
+#contact .btn-whatsapp {
+  background: #25D366;
+  color: white;
+  padding: 16px 36px;
+  font-size: 18px;
+  border-radius: 12px;
+  margin: 20px auto;
+  display: inline-block;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* ----------------- Hero Overlay ----------------- */
+.hero::before {
+  content: '';
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.45);
+  z-index: 1;
+}
+
+.hero h1, .hero p, .hero a {
+  position: relative;
+  z-index: 2;
+}
+
+/* ----------------- Section ----------------- */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f4f6f8;
+}
+
+.section h2 {
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* ----------------- Colorful Cards ----------------- */
+.card {
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.18);
+  margin: 20px;
+  text-align: center;
+  width: 280px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+  width: 80px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* Colorful service cards */
+.service1 { background: #ffebee; color: #c62828; }
+.service2 { background: #e8f5e9; color: #2e7d32; }
+.service3 { background: #e3f2fd; color: #1565c0; }
+
+/* ----------------- Lead Form Section ----------------- */
+.leadform-section {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  border-radius: 20px;
+  margin: 40px auto;
+  max-width: 900px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+}
+
+.leadform-section h2 {
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+}
+
+.leadform {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.leadform input,
+.leadform textarea {
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+}
+
+.leadform textarea {
+  min-height: 120px;
+}
+
+.leadform input:focus,
+.leadform textarea:focus {
+  outline: 3px solid rgba(255,255,255,0.5);
+}
+
+.leadform button {
+  background: #25D366;
+  color: white;
+  font-size: 18px;
+  padding: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.leadform button:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* ----------------- Footer ----------------- */
+.footer {
+  padding: 50px 20px;
+  background: #1a1a1a;
+  color: white;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* ----------------- Responsive ----------------- */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+
+  .card {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .leadform-section {
+    padding: 60px 15px;
+  }
+
+  .leadform-section h2 {
+    font-size: 2rem;
+  }
+}
